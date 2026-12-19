@@ -2,7 +2,8 @@
 
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Instagram, Menu, X } from 'lucide-react';
+import Image from 'next/image';
+import { Menu, X } from 'lucide-react';
 import { WHATSAPP_LINK } from './constants';
 
 const navLinks = [
@@ -54,11 +55,14 @@ export function Header() {
       >
         <div className="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between">
           {/* Logo */}
-          <a href="#hero" className="flex items-center gap-2 no-underline group">
+          <a href="#hero" aria-label="SecretGrowth home" className="flex items-center gap-2 no-underline group">
             <div className="relative">
-              <Instagram
-                className="w-7 h-7 text-neon-cyan group-hover:scale-110 transition-transform"
-                strokeWidth={1.5}
+              <Image
+                src="/logo.png"
+                alt=""
+                width={32}
+                height={32}
+                className="w-7 h-7 object-contain group-hover:scale-110 transition-transform"
               />
               <div className="absolute inset-0 blur-md bg-neon-cyan/20 rounded-full opacity-0 group-hover:opacity-100 transition-opacity" />
             </div>

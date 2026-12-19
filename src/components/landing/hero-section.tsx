@@ -1,7 +1,8 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Instagram, MessageCircle, Sparkles, Zap } from 'lucide-react';
+import Image from 'next/image';
+import { MessageCircle, Sparkles, Zap } from 'lucide-react';
 
 const WHATSAPP_LINK = 'https://wa.me/9162970977642';
 
@@ -26,7 +27,7 @@ export function HeroSection() {
       </div>
 
       <div className="relative z-20 max-w-5xl mx-auto text-center px-4 sm:px-6 py-20">
-        {/* Instagram-style logo + brand */}
+        {/* Brand mark */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
@@ -34,9 +35,12 @@ export function HeroSection() {
           className="mb-6 flex items-center justify-center gap-3"
         >
           <div className="relative">
-            <Instagram
-              className="w-10 h-10 sm:w-12 sm:h-12 text-neon-cyan"
-              strokeWidth={1.5}
+            <Image
+              src="/logo.png"
+              alt=""
+              width={48}
+              height={48}
+              className="w-10 h-10 sm:w-12 sm:h-12 object-contain"
             />
             <div className="absolute inset-0 blur-lg bg-neon-cyan/20 rounded-full" />
           </div>

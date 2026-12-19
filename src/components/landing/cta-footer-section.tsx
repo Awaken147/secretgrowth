@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import Image from 'next/image';
 import { MessageCircle, Phone, Instagram, ArrowRight, Sparkles } from 'lucide-react';
 import { WHATSAPP_LINK, WHATSAPP_NUMBER, WHATSAPP_NUMBER_RAW } from './constants';
 
@@ -129,7 +130,13 @@ export function Footer() {
           {/* Brand */}
           <div className="text-center md:text-left">
             <div className="flex items-center justify-center md:justify-start gap-2 mb-2">
-              <Instagram className="w-5 h-5 text-neon-cyan" strokeWidth={1.5} />
+              <Image
+                src="/logo.png"
+                alt=""
+                width={24}
+                height={24}
+                className="w-5 h-5 object-contain"
+              />
               <span className="text-lg font-bold gradient-text">SecretGrowth</span>
             </div>
             <p className="text-xs text-cyber-muted font-mono">

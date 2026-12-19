@@ -30,7 +30,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "SecretGrowth" }],
   icons: {
-    icon: "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>",
+    icon: [
+      { url: "/favicon.ico", type: "image/x-icon" },
+      { url: "/favicon-96x96.png", type: "image/png", sizes: "96x96" },
+    ],
+    apple: [
+      { url: "/apple-touch-icon.png", type: "image/png", sizes: "180x180" },
+    ],
   },
   openGraph: {
     title: "SecretGrowth — India's #1 Instagram Growth Service",
@@ -56,7 +62,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-[#050508] text-foreground`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-cyber-darker text-foreground`}
       >
         {children}
       </body>
