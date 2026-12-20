@@ -3,8 +3,7 @@
 import { motion } from 'framer-motion';
 import Image from 'next/image';
 import { MessageCircle, Sparkles, Zap } from 'lucide-react';
-
-const WHATSAPP_LINK = 'https://wa.me/9162970977642';
+import { WHATSAPP_LINK } from './constants';
 
 export function HeroSection() {
   return (

@@ -30,5 +30,5 @@ Stage Summary:
 - Fully mobile responsive with mobile nav menu
 - Matrix code rain particles, floating orbs, cyber grid, scan-line animations
 - Glassmorphism cards, neon glow buttons, smooth Framer Motion scroll animations
-- All WhatsApp links point to wa.me/9162970977642 with pre-filled order messages
+- All WhatsApp links point to wa.me/916297097642 with pre-filled order messages
 - Page compiles and serves successfully

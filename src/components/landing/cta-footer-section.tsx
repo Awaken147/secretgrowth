@@ -84,7 +84,7 @@ export function CTASection() {
               </a>
 
               <a
-                href={`tel:${WHATSAPP_NUMBER_RAW}`}
+                href={`tel:+${WHATSAPP_NUMBER_RAW}`}
                 className="neon-btn-outline inline-flex items-center gap-2"
               >
                 <Phone className="w-5 h-5" />
